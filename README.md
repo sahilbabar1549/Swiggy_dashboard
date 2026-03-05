@@ -1,4 +1,4 @@
-# 📊 Swiggy Sales Dashboard (Excel)
+# 📊 swiggy-food-delivery-sales-analysis (Excel)
 
 This project is an **interactive Excel dashboard** created to analyze Swiggy food delivery sales data.  
 It provides insights into sales performance, customer ratings, order trends, and regional analysis.
